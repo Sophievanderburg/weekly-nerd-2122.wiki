@@ -1,33 +1,40 @@
+## Notes on the weekly nerds
 <details>
-<summary>Naam 1</summary>
+<summary>Cyd Stumpel</summary>
 tekst
 </details>
 
 <details>
-<summary>Naam 2</summary>
+<summary>Alvaro Montoro</summary>
 tekst
 </details>
 
-<summary>Naam 3</summary>
+<details>
+<summary>Fenna de Wilde</summary>
 tekst
 </details>
 
-<summary>Naam 4</summary>
+<details>
+<summary>Krijn Hoetmer</summary>
 tekst
 </details>
 
-<summary>Naam 5</summary>
+<details>
+<summary>Vitaly Friedman</summary>
 tekst
 </details>
 
-<summary>Naam 6</summary>
+<details>
+<summary>Chanel</summary>
 tekst
 </details>
 
-<summary>Naam 7</summary>
+<details>
+<summary>Léonie Watson</summary>
 tekst
 </details>
 
-<summary>Naam 8</summary>
+<details>
+<summary>Rian Rietveld</summary>
 tekst
 </details>
