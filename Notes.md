@@ -196,3 +196,23 @@ contact<br>
 - bellen is eng<br>
 ↳ bied alternatief aan
 </details>
+
+## Notes on the weekly mingles
+<details>
+<summary>DEPT</summary>
+tekst
+</details>
+
+<details>
+<summary>Voorhoede</summary>
+Tekst
+</details>
+
+<details>
+<summary>Build in Amsterdam</summary>
+Tekst
+</details>
+
+<details>
+<summary>Label A</summary>
+</details>
