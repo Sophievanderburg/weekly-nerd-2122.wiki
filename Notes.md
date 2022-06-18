@@ -1,24 +1,25 @@
-## Notes on the weekly nerds
+## 🤓  Notes on the weekly nerds
 <details>
 <summary>Cyd Stumpel</summary>
-↳ freelance Creative Developer <br>
-awwwards → Jurylid <br>
+↳ freelance Creative Developer & judge at awwwards <br>
+<br>
+Cyd recieves a design for Desktop & Mobile <br>
+↳ Because there is so much more in between, she has to build & design that.<br>
+<br>
 Designing as a developer <br>
-• accessibility <br>
-• responsive Design <br>
-• gebruikers onderzoek → niet veel in de praktĳk <br>
-• formulieren <br>
-• interactie <br>
-Cyd krĳgt ontwerp van Desktop & Mobiel <br>
-↳ er zit veel tussen! Die bedenkt ze zelf! <br>
-Designers denken niet aan hoe een site werkt met een CMS <br>
+There are a view things most designers forget to design:<br>
+• Accessibility: Most designers use only icons on buttons <br>
+• Responsive Design: What is shown on screens that are bigger than mobiles and smaller than desktops? <br>
+• Forms: What happens if something goes wrong? (Error state) <br>
+• Micro interactions: What animations are on the page? How does the page change when the user navigates? <br>
+• Data: How does the site work with a CMS? <br>
 </details>
 
 <details>
 <summary>Alvaro Montoro</summary>
-UI Manager @visa <br>
-- Loves using CSS → for work & as a hobby <br>
-CSS is awesome (like... for real) <br>
+↳ UI Manager @visa <br>
+- Loves using CSS for work & as a hobby <br>
+CSS is awesome (like... for real) because: <br>
 - It's transversal <br>
 - Powerfull <br>
 - Compatible <br>
@@ -45,7 +46,7 @@ Coding <br>
 ↳ Pseudo-random <br>
 ↳ Multimedia <br>
 <br>
-"In a World of Js framework s & over-engi­neered websites. embrace the simplicity & freshness of using puin HTML & CSS" <br>
+"In a World of Js frameworks & over-engi­neered websites, embrace the simplicity & freshness of using puin HTML & CSS" <br>
 <br>
 SVG is most times biggest than a CSS 'drawing'
 </details>
@@ -57,28 +58,28 @@ tekst
 
 <details>
 <summary>Krijn Hoetmer</summary>
-Frontender (alleen backend als nodig) <br>
-• Heeft eigen CMS gebouwd <br>
-• Speelt badminton ☺ <br>
-Probleem → tellen met Map tijdens wedstrijden <br>
-oplossing → borden + QR-code <br>
+↳ Frontender (Only does backend if it is really needed) <br>
+Krijn plays badminton and found a problem that he wanted to solve. <br>
+Problem → During games, someone has to count the score with binders. It is not convenient and a burden to do.<br>
+Solution → An electric score board that can be controlled with your phone through a QR-code <br>
+To solve this, Krijn build his own CMS and now the solution is used on all levels of competition.<br>
 <br>
-Een web app is nooit af. <br>
-↳ door ontwikkeling is moeilijk als je denkt dat het af is. <br>
+Important lesson: A webapp is never finished. There is always something that can be better.<br>
+↳ You can't improve if you think it is finished <br>
 </details>
 
 <details>
 <summary>Vitaly Friedman</summary>
+↳ Author and editor of Smashing Magazine.
 Designing for complex UIS <br>
-some things are complex <br>
-↳ we help the users using the UI by making it as simpele as possible → some things need details! <br>
+We help the users use the UI by making it as simpele as possible, but some things are complex so they need details! <br>
 <br>
 Data managers <br>
 - Lot of data<br>
 - Lot of statistics<br>
 - Lot of forms <br>
 <br>
-Vavigation patterns <br>
+Navigation patterns <br>
 → Complex menu's<br>
 → Menu on hover <br>
 ↳ Do not do this anymore!<br>
@@ -90,65 +91,63 @@ Vavigation patterns <br>
 Make KPI for design<br>
 ↳ otherwise you argue subjectly<br>
 <br>
-Disabled submit button don’t explain what enables them.<br>
-Place the error State at the location where the mistake was made.
+Most disabled submit button don’t explain what enables them. → Place the error State at the location where the mistake was made.
 </details>
 
 <details>
 <summary>Chanel</summary>
-↳ van triple in Alkmaar
-frontend set-up
+↳ Developer at triple in Alkmaar
+There is a gap between school projects & real projecten.
 
-Er is een gat tussen school projecten & echte projecten.
+One is the setup
 
-Gemiddelde setup bĳ Triple
+This is the setup at Triple:
 - git
 - NPM
-- vanilla/library/framework ← één van deze <br>
-↳ vaak react of NEXTjs
-- typoscript <br>
-↳ ­typechecking van je editor
-- ES lint voor consistentie in de code
-- prettier voor consistentie in code
-- Sass (extent op CSS) → formules in css
-- webpack/vit = build tools
-- babel (ES6 gebruiken in oudere browsers)
-- Azure & Azure Devops (website live zetten)
+- vanilla/library/framework ← oen of these. It depends on the project <br>
+↳ Most times they use react of NEXTjs
+- Typescript <br>
+↳ ­has build in typechecking in your editor
+- ES lint voor consistency in the code
+- Prettier voor consistency in code
+- Sass (extention on CSS) → formules in css
+- Webpack/vit (build tools)
+- babel (to use ES6 in older browsers)
+- Azure & Azure Devops (To get the website live)
 - pipelines
-- Dev-     /ACC-           /PROD omgeving<br>
-   ↳ test    ↳ akkoord     ↳ echt
+- Dev-     /ACC-           /PROD environment<br>
+   ↳ test    ↳ akkoord     ↳ real
 </details>
 
 <details>
 <summary>Léonie Watson</summary>
-Geen zicht? → geluid
-Something simple → very straight forward.
+No sight? → Use sound
+Something simple is, most times, very straight forward.
 
 • Architecture is very important <br>
 ↳ not graphic, but voice design <br>
-Different Voices: Male/gemak, accent, language, Q = gender USS Voice <br>
-↳ By voices we can identity with the interface<br>
+Different Voices: Male/female, accent, language, Q = gender USS Voice <br>
+↳ By voices we can identity with the interface. The same as people do when they like the design.<br>
 <br>
 • Voice Design<br>
 CSS speech Module → browsers do not support it!<br>
-↳ CSS values for voice design<br>
-SSML:<br>
-↳ popular because of Google home etc.<br>
-	◦ Voice & ehlphasis elements<br>
-	◦ language & break elements<br>
+↳ There are CSS values for voice design<br>
+SSML: Popular because of Google home etc.<br>
+◦ Voice & ehlphasis elements<br>
+◦ language & break elements<br>
 <br>
 • Content<br>
-↳ Describe images → an images have a function (even if it is to set a mood)<br>
+↳ Describe images: All images have a function (even if it is to set a mood) Describ them so people with a screenreader will notice them too.<br>
 <br>
-• Build Mings property<br>
-↳ The Screen reader needs information about the element<br>
+• Build things properly<br>
+↳ The Screen reader needs information about the element. By developing correctly the screenreader will work more properly.<br>
 <br>
 • Write proper content<br>
 ↳ Punctuation <br>
 ↳ Acronyms<br>
 <br>
 • Don' t panic<br>
-↳ Screen readers do some weird things<br>
+↳ Screen readers do some weird things sometimes<br>
 <br>
 • Performance<br>
 ↳ Listen at faster speed<br>
@@ -156,48 +155,39 @@ SSML:<br>
 
 <details>
 <summary>Rian Rietveld</summary>
-Ontwerpen voor cognitieve beperking → Web accessibility <br>
+Designing for cognitive disabilities → Web accessibility <br>
 <br>
-Cognitieve beperking<br>
-↳ zit tussen je oren → hersenen werken anders <br>
+cognitive disability<br>
+↳ sits between your ears: The brain works differently than normal. <br>
 <br>
-permanente beperkingen<br>
-→ ADHD <br>
-↳ Druk. weinig focus<br>
-→ Autisme<br>
-↳ behoefte aan structuur, slecht plannen, sociaal contact<br>
-→ Dyslexie<br>
-↳ technisch lezen is moeilĳk, kĳkt liever dan je leest<br>
-→ angststoornis<br>
-↳ behoefte structuur & voorspelbaarheid<br>
+Permanent disabilities<br>
+→ ADHD: Hyperactive & lack of focus<br>
+→ Autism: In need of structure, bad at planning and social contact. <br>
+→ Dyslexie: technical reading is hard. They rather look at images than reading.<br>
+→ Anxiety disorder: In need of structure & predictability<br>
 <br>
-Tijdelijke beperking<br>
-→ Kater<br>
-→ Moe<br>
-→ Boos/verdriet/geïrriteerd<br>
-→ Lawaaïge omgeving<br>
-→ Je kunt niet goed lezen<br>
+Temporary disabilities<br>
+→ Hangover<br>
+→ Tired<br>
+→ Angry/sad/annoyed<br>
+→ Loud environment<br>
+→ Not being able to read very well (it is dark/you are walking etc)<br>
 <br>
-Tips om ze te helpen <br>
-Tekst <br>
-- consistente navigatie & indeling<br>
-↳ geef houvast → titels, navigatie, kruimelpad, footer met links<br>
-- leg icoontjes uit<br>
-↳ icoon + uitleg woord<br>
-- animaties: geef de gebruiker controle<br>
-↳ animaties leiden af → laat ze ze uit kunnen zetten<br>
-- Maar tekst zo leesbaar mogelijk<br>
-↳ all caps is niet heel leesbaar<br>
-- gebruik kopjes & sub kopjes & korte paragrafen<br>
-↳ paragrafen niet centreren, niet te brede paragrafen<br>
-- Maak informatie visueel<br>
+Tips to help them <br>
+Text <br>
+- consistent navigation & layout: Give them something to hold on to → titles, navigation, breadcrumbs, footer with links<br>
+- Explain icons: Always use a word WITH the icon<br>
+- animations: Give the user the control. Animation can distract the user from what they are trying to do. Enable them to turn the animations off. <br>
+- Let the text be as readable as possible: all-caps make the text harder to read.<br>
+- Use headings, subheadings and short paragraphs: Don't center the text in paragraphs and do not make them too wide.<br>
+- Let the information be as visual as possible<br>
 <br>
-contact<br>
-- bellen is eng<br>
-↳ bied alternatief aan
+Contact<br>
+- Calling can be scary for some people<br>
+↳ Give them an alternative way to search contact
 </details>
 
-## Notes on the weekly mingles
+## 🤙 Notes on the weekly mingles
 <details>
 <summary>DEPT</summary>
 tekst
