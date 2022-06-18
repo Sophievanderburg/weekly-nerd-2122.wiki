@@ -1,10 +1,12 @@
 Typescripts popularity has increased over the last view years. It was mentioned in several talks at my school. Yet, it still is kind of a mystery to me, what it is exactly and why we should use it. So, this is me doing some research and trying to figure that out.
 
-‘TypeScript adds additional syntax to JavaScript to support a tighter integration with your editor. Catch errors early in your editor.’ - Typescript writer
-Makes sense right? No? Well, it does not say much to me either. ‘Catch errors early’ sound very good though. But how does it do that? Let’s find out.
+> ‘TypeScript adds additional syntax to JavaScript to support a tighter integration with your editor. Catch errors early in your editor.’ ~ [typescriptlang](https://www.typescriptlang.org/) <br>
+
+Makes sense right? No? Well, it does not say much to me either. ‘Catch errors early’ sound very good though. But how does it do that? Let’s find out!
 
 ### What is Typescript?
-I think we all have been there: you try to run your code and all you get is errors or (even worse) just ‘undefined’. Typescript should be able to prevent you from making these kind of mistakes.
+Typescript is a programming language created by Microsoft. It is an addition to Javascript that adds static typing to the language. <br>
+I think we all have been there: you try to run your code and all you get is errors or (even worse) just ‘undefined’. Typescript is able to prevent you from making these kind of mistakes.
 TypeScript has a static type checker. This means it check the kinds of values that are used in the code. Because it can check those values, it can also detect errors before running the program. 
 In the end Typescript compiles to JavaScript, so the Typescript code can run in any environment that supports Javascript.
 
