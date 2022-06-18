@@ -1,4 +1,4 @@
-## 🤓  Notes on the weekly nerds
+## 🤓 Weekly nerds
 <details>
 <summary>Cyd Stumpel</summary>
 ↳ freelance Creative Developer & judge at awwwards <br>
@@ -197,7 +197,7 @@ Contact<br>
 ↳ Give them an alternative way to search contact
 </details>
 
-## 🤙 Notes on the weekly mingles
+## 🤙 Weekly mingles
 <details>
 <summary>DEPT</summary>
 The first weekly mingle was at DEPT. I really wanted to go there, because it is high on the list of companies where I would like to do my internship.
