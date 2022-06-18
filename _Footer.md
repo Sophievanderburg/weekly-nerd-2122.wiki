@@ -1,0 +1,1 @@
+Sophie van der Burg | Weekly Nerd | Minor webdesign & development | 2022
