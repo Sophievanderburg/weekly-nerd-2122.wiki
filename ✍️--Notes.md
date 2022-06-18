@@ -211,7 +211,14 @@ I got a good impression of DEPT during the weekly mingle. Immediately after the 
 
 <details>
 <summary>Voorhoede</summary>
-Tekst
+This week I was at the Voorhoede of the weekly mingle. I was curious about this company, because one of the teachers of the minor works here.<br>
+Voorhoede is a digital agency that builds websites. They focus on the front-end development.<br>
+<br>
+At Voorhoede we received an explanation of how they start a project. They work according to the atomic design principle. This means that the website is made up of organisms, an organism is made up of molecules and a molecule is made up of atoms. For example, a page has a header (organism) that has a navigation (molecule) in it and the navigation contains links (atoms). By building the webpages this way, components can be used. This is good for the scalability of the website.<br>
+<br>
+Therefore, we got an assignment that they always do at Voorhoede themselves before they start building a website. We were given a large sheet of paper and a few designs printed out. It was our job to completely devide the atoms, molecules & organisms of the designs. By cutting everything out and dividing it all into organisms, molecules and atoms, you get a good overview of what is on a page.
+
+I found the way of working super interesting and I will definitely include the assignment in my next project.
 </details>
 
 <details>
