@@ -53,7 +53,17 @@ SVG is most times biggest than a CSS 'drawing'
 
 <details>
 <summary>Fenna de Wilde</summary>
-tekst
+↳ Old CMD student, Front end developer at bakken en baeck, used to work at Build in Amsterdam
+
+Great design and accessibility can go together (moooi website)
+
+Things Fenna always makes sure that are in the website for accessibility:
+* Focus State
+* Focus lock
+* Escape voor overlays & pop-ups
+* Text in a button or lonk for the screenreader.
+
+Fenna is now working on a project with generative arts: Art made by an autonomous system.
 </details>
 
 <details>
