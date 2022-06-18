@@ -223,7 +223,13 @@ I found the way of working super interesting and I will definitely include the a
 
 <details>
 <summary>Build in Amsterdam</summary>
-Tekst
+This week I went to Build in Amsterdam. This company is also high on my list of where I would like to do an internship.<br>
+<br>
+We were received by Folkert-Jan. When we arrived we were first given a tour of the office. It was a open space with a nice, quiet atmosphere. Then we got a presentation about Build in Amsterdam. Build in Amsterdam wants to create an online Flagship store for their customers. A flagship store is the main store where they have everything and spend a little more time and money on the looks of the store. I thought this was a nice approach. Folkert showed us some websites they made. They focus on the design and do a lot of animations which makes the user experience great.<br>
+<br>
+Then we had a bit of live coding of one of the projects Folkert had worked on. He took us step by step through what he did and how he got to the code he eventually wrote. He asked us questions he asked himself during his own journey. I enjoyed experiencing that briefly and some of the struggles he shared with us were very relatable.<br>
+<br>
+I thought it was a successful weekly mingle. I had already sent an application, but now I am sure that I would like to do my internship there.
 </details>
 
 <details>
