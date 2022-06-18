@@ -200,7 +200,13 @@ Contact<br>
 ## 🤙 Notes on the weekly mingles
 <details>
 <summary>DEPT</summary>
-tekst
+The first weekly mingle was at DEPT. I really wanted to go there, because it is high on the list of companies where I would like to do my internship.
+DEPT is a digital agency that offers full service. They take full responsibility for the project, from marketing and branding to design and development.
+
+In the beginning we were given a tour of the building. Then we got a presentation about DEPT. During the presentation they mainly explained how they work. The project seems to go through the company like in a factory: The first steps are done by branding, then a design is made for the product and finally it is built and delivered. I think this is a very productive way of working and gives overview (Certainly for such a large company like DEPT)
+They also talked about the work culture: Work hard, play hard. They have drinks every Friday and also have parties once in a while. If you work hard and there is success, it can be celebrated. I personally think like this way of working.
+
+I got a good impression of DEPT during the weekly mingle. Immediately after the visit, I submitted an application for my internship for next school year.
 </details>
 
 <details>
