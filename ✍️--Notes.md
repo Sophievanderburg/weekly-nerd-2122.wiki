@@ -234,4 +234,11 @@ I thought it was a successful weekly mingle. I had already sent an application, 
 
 <details>
 <summary>Label A</summary>
+Lastly, I went to Label A. I had never heard of Label A before to be honest. So I was really curious about who they are and what they do.<br> Label A is a digital product agency. They do both design and development. Their goal is to add value to everything they make.<br>
+<br>
+When we arrived I immediately noticed that it was quite quiet in the officethat day because there were 5 people present. Gavin said that many employees also work from home or from Rotterdam (their other location). It was also quite warm that day, so I understand that people want to work from home.<br>
+<br>
+We got an office tour and a presentation about Label A. What really appealed to me was the academy they have for starting employees. The idea is that you are not thrown in at the deep end and this makes the start much smoother. In addition to your regular work, you will also receive other assignments that help you develop certain skills that you want to improve. That ratio would be about 80/20.<br>
+<br>
+At Label A they work with typescript. We also received a mini-course of typescript. We were given assignments that we had to solve by writing the correct code. I have to say that it went a bit fast for me, but it was educational! I've heard/read of typescript before, so it is certainly useful to do further research on that.
 </details>
