@@ -1,8 +1,8 @@
-During the minor the word ‘framework’ is thrown around a lot (like seriously a lot). The students want to use them, but the teachers advice you not to. This really confused me, because why would a student want to use something a teacher says not to use? Because I do not have a lot of experience developing I have not used one before. So if you are sitting here feeling like a noob because you do not know what a framework is or what is does, I am here for you. I’ve some research and I am going to tell you all about it.
+During the minor, the word ‘framework’ is thrown around a lot (like seriously a lot). The students want to use them, but the teachers advice you not to. This really confused me, because why would a student want to use something a teacher says not to use? Because I do not have a lot of experience developing I have not used one before. So if you are sitting here feeling like a noob because you do not know what a framework is or what is does, I am here for you. I’ve some research and I am going to tell you all about it.
 
 ### What is a framework?
 The word kind of speaks for itself. The definition of a framework is: ‘a supporting structure around which something can be built’ (https://dictionary.cambridge.org/dictionary/english/framework)
-Frameworks are made to make developing in a particular language easier. Think of it as a template. The framework makes a page with blanks. Those blanks can be filled in by adding code. 
+Frameworks are made to make developing in a particular language easier. Think of it as a template. The framework makes a page with blanks. Those blanks can be filled in by adding code. This way you do not have to build the page form scratch.
 
 ### What kind frameworks are there?
 All development frameworks are all based on a specific of language.
@@ -14,7 +14,7 @@ In development there are e different types of framework:
 - Data science frameworks (Tensorflow)
 - Front-end frameworks (React Js, Vue Js, Angular)
 
-So those are different types of frameworks, but the one we are talking about is front-end framework. Front-end frameworks provide basic templates and components of HTML, CSS, and JavaScript for building the front-end of a website or web app.
+So those are the different types of frameworks, but the one we are talking about in the minor is a front-end framework. Front-end frameworks provide basic templates and components of HTML, CSS, and JavaScript for building the front-end of a website or web app. You can alter them and add things that you need.
 
 ### What are the benefits?
 A framework…
@@ -24,12 +24,12 @@ A framework…
 - Helps improve security 
 - Offers a base of support
 
-In short, it saves time and money
+In short, it saves effort, time and money(for companies).
 
 ### Are there any disadvantages?
-- You have to follow the rules of the framework 
-- You can get stuck in the framework if you do not understand the language that it is based on.
-- Setting up a framework properly can take a lot of time, so it is not good to use them for small projects. You will probably be faster is you code them yourself
+- You have to follow the rules of the framework. This can limit you during developing. 
+- You can get stuck in the framework if you do not completely understand the language that it is based on.
+- Setting up a framework properly can take a lot of time, so it is not good to use them for small projects. You will probably be faster is you code them yourself.
 - If the framework has a bug, it can affect your application.
 
 ### Conclusion
