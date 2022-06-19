@@ -1,4 +1,4 @@
-Typescripts popularity has increased over the last view years. It was mentioned in several talks at my school. Yet, it still is kind of a mystery to me, what it is exactly and why we should use it. So, this is me doing some research and trying to figure that out.
+Typescripts popularity has increased over the last view years. It was mentioned in several talks at my school. Yet, it still is kind of a mystery to me. What is it exactly and why should we use it?
 
 > ‘TypeScript adds additional syntax to JavaScript to support a tighter integration with your editor. Catch errors early in your editor.’ ~ [typescriptlang](https://www.typescriptlang.org/) <br>
 
@@ -6,8 +6,8 @@ Makes sense right? No? Well, it does not say much to me either. ‘Catch errors 
 
 ### What is Typescript?
 Typescript is a programming language created by Microsoft. It is an addition to Javascript that adds static typing to the language. <br>
-I think we all have been there: you try to run your code and all you get is errors or (even worse) just ‘undefined’. Typescript is able to prevent you from making these kind of mistakes.
-TypeScript has a static type checker. This means it check the kinds of values that are used in the code. Because it can check those values, it can also detect errors before running the program. 
+I think we all have been there: you try to run your code and all you get is errors or (even worse) just ‘undefined’. Typescript is able to prevent you from making these kinds of mistakes.
+TypeScript has a static type checker. This means it check the kinds of values that are used in the code. Because it can check those values, it can also detect errors before actually running the program. 
 In the end Typescript compiles to JavaScript, so the Typescript code can run in any environment that supports Javascript.
 
 ### Types
@@ -30,8 +30,7 @@ my_sum(a, b);
 ```
 
 Typescript sends the error: ``Argument of type 'string' is not assignable to parameter of type 'number’.``
-
-This happens because you said ``b:number``, so the type is not correct.
+This happens because you said b should be a number with``b:number``, so the type is not correct.
 
 **Types of Type**<br>
 There are a lot of types in type script. 
@@ -40,17 +39,17 @@ Here a view examples:
 - Number
 - String
 - Any & unknown (type can be anything)
-- Void (no value returned)
+- Void (when no value returned)
 - Never (something that should never occur)
 - Intersection (has more types in one type -> both are correct)
-- union (Can be different type but can not contain multiple types at once)
+- Union (Can be different types but can not contain multiple types at once)
 
 ### Why use Typescript?
 Typescript…
 - Is more reliable
 - Is easier to refactor
 - Avoids silly errors
-- Makes you think before you code: You have to think what type you are going to use
+- Makes you think before you start coding: You have to think what data (and therefore also what types) you are going to use
 
 ##
 ### Sources
